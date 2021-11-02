@@ -21,12 +21,12 @@ Now add this line of code in here -
 
 > Installation
 
-_If you are on Linux - _
+*If you are on Linux - 
 
 To install all the dependencies required, run the _install.sh_ file.
 `$ bash install.sh`
 
-_If you are on Windows / Mac OS - _
+*If you are on Windows / Mac OS - 
 
 To install the dependencies , install them through the _requirements.txt_ file.
 
